@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="pt-BR" original="PTR_Task_ProductionListLines">
+    <body>
+      <group id="body">
+        <trans-unit id="Page 2666844243 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Production List Line</source>
+          <target state="translated">Linhas Lista Produção</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTR ProductionListLine - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2666844243 - Control 767771790 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the description from the header.</source>
+          <target state="translated">Especifica a descrição do cabeçalho.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTR ProductionListLine - Control PTR Item Header Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2666844243 - Control 767771790 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item Header Description</source>
+          <target state="translated">Descrição Item do Cabeçalho</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTR ProductionListLine - Control PTR Item Header Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2666844243 - Control 260510263 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Last Purchase Cost Posted</source>
+          <target state="translated">Último Custo Compra Registrado</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTR ProductionListLine - Control PTR Last Purchase Cost Posted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2666844243 - Control 3056760785 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total last purchase cost calculated from Quantity per multiplied by Last Purchase Cost Posted.</source>
+          <target state="translated">Especifica o custo total da última compra, calculado a partir da “Quantidade por” multiplicada pelo “Custo da última compra lançado”.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTR ProductionListLine - Control PTR Total Last Purch. Cost - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2666844243 - Control 3056760785 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Last Purchase Cost Posted</source>
+          <target state="translated">Total Último Custo Compra Registrado</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTR ProductionListLine - Control PTR Total Last Purch. Cost - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2666844243 - Control 366652059 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the total unit cost calculated from Quantity per multiplied by Unit Cost.</source>
+          <target state="translated">Especifica o custo unitário total calculado a partir da “Quantidade por” multiplicada pelo “Custo unitário”.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTR ProductionListLine - Control PTR Total Unit Cost - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2666844243 - Control 366652059 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Unit Cost</source>
+          <target state="translated">Total Custo Unitário</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTR ProductionListLine - Control PTR Total Unit Cost - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2666844243 - Action 2558911137 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Where-used</source>
+          <target state="translated">Onde é Utilizado</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page PTR ProductionListLine - Action Where-used - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1923508268 - Field 767771790 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2624288207">
+          <source>Specifies a description for the header item.</source>
+          <target state="translated">Especifica uma descrição para o item do cabeçalho.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTR Table Ext 99000772 55201 - Field PTR Item Header Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1923508268 - Field 767771790 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2624288207">
+          <source>Item Header Description</source>
+          <target state="translated">Descrição Item do Cabeçalho</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTR Table Ext 99000772 55201 - Field PTR Item Header Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1923508268 - Field 260510263 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2624288207">
+          <source>Specifies the last purchase cost posted for the item.</source>
+          <target state="translated">Especifica o último custo de compra lançado para o item.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTR Table Ext 99000772 55201 - Field PTR Last Purchase Cost Posted - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1923508268 - Field 260510263 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2624288207">
+          <source>Last Purchase Cost Posted</source>
+          <target state="translated">Último Custo Compra Registrado</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTR Table Ext 99000772 55201 - Field PTR Last Purchase Cost Posted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1923508268 - Field 2971378893 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2624288207">
+          <source>Specifies the current unit cost of the item.</source>
+          <target state="translated">Especifica o custo unitário atual do item.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTR Table Ext 99000772 55201 - Field PTR Unit Cost - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1923508268 - Field 2971378893 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2624288207">
+          <source>Unit Cost</source>
+          <target state="translated">Custo Unitário</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension PTR Table Ext 99000772 55201 - Field PTR Unit Cost - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

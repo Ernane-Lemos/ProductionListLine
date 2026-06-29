@@ -1,0 +1,34 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "SEVEN GEL INDUSTRIA E COMERCIO LTDA",
+             "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "DEV-COP",
+            "schemaUpdateMode": "ForceSync",
+           //"schemaUpdateMode": "Synchronize",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "tenant": "4b53c722-34c4-4fd4-9744-1f9608395664"
+        },
+         {
+            "name": "Pentare Consultoria",
+            "startupCompany": "Pentare Consultoria",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "Teste",
+            "schemaUpdateMode": "ForceSync",
+            //"schemaUpdateMode": "Synchronize",
+            "breakOnError": true,
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "tenant": "86466b74-0140-40b0-99a0-ee0ad6251780"
+        }
+    ]
+}

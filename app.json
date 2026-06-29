@@ -1,0 +1,58 @@
+{
+  "id": "aab92afe-a2a8-4f01-9469-b044edf030ee",
+  "name": "PTR_Task_ProductionListLines",
+  "publisher": "Pentare Consultoria em Tecnologia Ltda",
+  "version": "26.260625.0.1",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+     {
+      "id": "70f44e8d-e55c-4d70-b893-135651db87e0",
+      "name": "Localization for Brazil",
+      "publisher": "Fênix Sistemas e Consultoria Ltda.",
+      "version": "22.0.0.0"
+    },
+    {
+      "id": "747a5cf7-495f-4c89-aa26-002ae71ff73f",
+      "name": "Localization for Brazil - Banking",
+      "publisher": "Fênix Sistemas e Consultoria Ltda.",
+      "version": "22.0.0.0"
+    },
+    {
+      "id": "376c9fae-1c31-4b2a-b6d2-782e7993a756",
+      "name": "Localization for Brazil - Tax Books",
+      "publisher": "Fênix Sistemas e Consultoria Ltda.",
+      "version": "22.0.0.0"
+    },
+    {
+      "id": "3baa3f5d-cd5b-4e9c-b7d8-8cd0e63c2e0b",
+      "name": "PTR_Template_Pentare",
+      "publisher": "Pentare Consultoria em Tecnologia Ltda",
+      "version": "22.250610.1.1"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "27.0.0.0",
+  "idRanges": [
+    {
+      "from": 55201,
+      "to": 55205
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith",
+    "TranslationFile"
+  ]
+}
